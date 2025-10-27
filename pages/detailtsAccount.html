@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi tiết tài khoản</title>
+
+  <link rel="stylesheet" href="../CSS/detailtsAccount.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="shortcut icon" href="https://learn.rikkeiacademy.com/favicon.ico.png" />
+
+</head>
+
+<body>
+  <div class="container">
+    <div class="body-container">
+      <div class="body-left">
+        <div class="nav">
+          <div class="body-top-nav">
+            <div>
+              <img class="logo-university" src="../assets/icons/Logo phenikaa.png" alt="">
+            </div>
+            <div class="body-search">
+              <img class="icon-search" src="../assets/icons/search.png" alt="">
+              <input class="iput-search" type="text">
+            </div>
+            <div class="list-link">
+              <div class="link">
+                <ion-icon class="icon" name="people-outline"></ion-icon>
+                <a href="./account.html">Tài khoản</a>
+              </div>
+              <div class="link">
+                <img class="icon" src="../assets/icons/hand-icon.png" alt="">
+                <a href="./home_of_partner.html">Đối tác</a>
+              </div>
+              <div class="link">
+                <img class="icon" src="../assets/icons/Video-elearning.png" alt="">
+                <a href="./elearning.html">Khóa học (E-learning)</a>
+              </div>
+              <div class="link">
+                <img class="icon" src="../assets/icons/class-icon.png" alt="">
+                <a href="./office-course-manager.html">Lớp học offline</a>
+              </div>
+              <div class="link">
+                <img class="icon" src="../assets/icons/Exam-icon.png" alt="">
+                <a href="./exam_manager.html">Kỳ thi</a>
+              </div>
+              <div class="link">
+                <img class="icon" src="../assets/icons/certificate-icon.png" alt="">
+                <a href="./certificate_management.html">Chứng chỉ</a>
+              </div>
+              <div class="link">
+                <img class="icon" src="../assets/icons/report-icon.png" alt="">
+                <a href="">Báo cáo tài chính</a>
+              </div>
+              <div class="link">
+                <img class="icon" src="../assets/icons/Buildings-icon.png" alt="">
+                <a href="">Cơ sở hạ tầng</a>
+              </div>
+              <div class="link">
+                <img class="icon" src="../assets/icons/news-icon.png" alt="">
+                <a href="">Tin tức, thông báo</a>
+              </div>
+              <div class="link">
+                <img class="icon" src="../assets/icons/setting-icon.png" alt="">
+                <a href="">Cấu hình</a>
+              </div>
+
+            </div>
+          </div>
+          <div class="body-bottom-nav">
+            <div class="logo-user">
+              <img id="img-user-login" src="" alt="">
+            </div>
+            <div class="body-name-email">
+              <div class="name-out">
+                <p class="name-userLogin" id="name-user-login"></p>
+                <img class="log-out" id="log-out" src="../assets/icons/Icon-out.png" alt="">
+              </div>
+              <div class="email-user-login" id="email-user-login"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="body-right">
+        <header class="header-content">
+          <!-- Đầu của Content -->
+          <div class="header-title">
+            <img id="icon-go-home" src="../assets/icons/home-icon.png" alt="">
+            <img src="../assets/icons/chevron-right-icon.png" alt="">
+            <p>Tài khoản</p>
+            <img src="../assets/icons/chevron-right-icon.png" alt="">
+            <p>Thông tin cá nhân</p>
+          </div>
+          <!-- Thêm tài khoản -->
+          <div class="title-body">
+            <div id="title-Account">
+              <div>
+                <img class="logo-account" id="logo-account" src="" alt="">
+              </div>
+              <div class="name-role">
+                <div class="name-Account" id="name-Account"></div>
+                <div class="role-Account" id="role-Account"></div>
+              </div>
+            </div>
+            <div style="display: flex; gap: 12px;">
+              <button class="btn-add-account" id="btn-edit-account"> + Cập nhật tài khoản</button>
+            </div>
+          </div>
+        </header>
+        <!-- thông tin cá nhân-->
+        <div class="list-account">
+          <div class="box-list">
+            <p>Thông tin cá nhân</p>
+          </div>
+          <div class="box-list">
+            <p>Khóa học (E-Learning)</p>
+            <p class="number-user" id="number-course-online"></p>
+          </div>
+          <div class="box-list">
+            <p>Lớp học offline</p>
+            <p class="number-user" id="number-course-online"></p>
+          </div>
+          <div class="box-list">
+            <p>Kỳ thì</p>
+            <p class="number-user" id="number-exam"></p>
+          </div>
+        </div>
+        <!-- Tỉ lệ học tập  -->
+        <div class="learning-stats">
+          <div class="stat-block">
+            <div class="top-block">
+              <p>Tỉ lệ đi học</p>
+              <img src="../assets/icons/Dropdown-icon.png" alt="">
+            </div>
+            <div class="bottom-bock">
+              <div class="firt-bottom-block">90%</div>
+              <div>30/12</div>
+            </div>
+          </div>
+          <div class="stat-block">
+            <div class="top-block">
+              <p>Tỉ lệ làm bài tập</p>
+              <img src="../assets/icons/Dropdown-icon.png" alt="">
+            </div>
+            <div class="bottom-bock">
+              <div class="firt-bottom-block">90%</div>
+              <div>30/12</div>
+            </div>
+          </div>
+          <div class="stat-block">
+            <div class="top-block">
+              <p>Tỉ lệ chuẩn bị bài</p>
+              <img src="../assets/icons/Dropdown-icon.png" alt="">
+            </div>
+            <div class="bottom-bock">
+              <div class="firt-bottom-block">90%</div>
+              <div>30/12</div>
+            </div>
+          </div>
+        </div>
+        <!-- Thông tin chi tiết -->
+        <div class="personal-info">
+          <div class="info-row">Thông tin cá nhân</div>
+
+          <div class="info-row">
+            <div class="info-col">
+              <p>Mã tài khoản</p>
+              <div id="accountId"></div>
+            </div>
+            <div class="info-col">
+              <p>Ngày sinh</p>
+              <div id="birthDate"></div>
+            </div>
+            <div class="info-col">
+              <p>Quê quán</p>
+              <div id="homeTown"></div>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <div class="info-col">
+              <p>Số điện thoại</p>
+              <div id="phoneNumber"></div>
+            </div>
+            <div class="info-col">
+              <p>Email</p>
+              <div id="emailAccount"></div> <!-- Có vẻ dữ liệu này sai -->
+            </div>
+            <div class="info-col">
+              <p>Trường</p>
+              <div id="schoolAccount"></div>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <div class="info-col">
+              <p>Mã <span class="type-account" id="type-account"></span></p>
+              <div id="studentId"></div>
+            </div>
+            <div class="info-col">
+              <p>Khoá học</p>
+              <div id="yearStudy"></div>
+            </div>
+            <div class="info-col">
+              <p>Chuyên nghành</p>
+              <div id="major"></div>
+            </div>
+          </div>
+          <br>
+          <hr>
+        </div>
+        <!-- khoá học -->
+        <div class="section">
+          <div class="section-title">Khoá học (E-Learning) <span class="number-course-ofline"
+              id="number-course-online"></span></div>
+          <div class="card-grid" id="body-render-elearning-course">
+          </div>
+        </div>
+
+
+        <div class="section">
+          <div class="section-title">Lớp học offline <span class="number-course-ofline"
+              id="number-course-offline"></span></div>
+          <div class="card-grid" id="body-render-offline-course">
+          </div>
+        </div>
+
+
+        <div class="section">
+          <div class="section-title">Kì thi <span class="number-exam" id="number-exam"></span></div>
+          <div class="card-grid" id="body-render-exam-course">
+
+           
+          </div>
+        </div>
+
+        <!-- bên phải -->
+      </div>
+
+    </div>
+  </div>
+  </div>
+  <!-- modal cập nhật tài khoản -->
+  <div style="display: none;" class="modal-edit-account" id="modal-edit-account">
+    <div class="modal-add">
+      <div class="body-modals">
+        <header class="header-modal-add">
+          <p class="title-add">Cập nhật thông tài khoản</p>
+          <img class="out-icon" id="out-icon-edit" src="../assets/icons/_Button-base-out-icon.png" alt="">
+        </header>
+        <div class="body-modal-add body-modal-edit">
+          <!-- body 1 của form -->
+          <div>
+            <form action="" class="form-add-account">
+              <div class="body-form1" style="display: flex;">
+                <div class="left-body-modal1">
+                  <div>Thông tin chung</div>
+                  <p>Cập nhật thông tin chung về tài khoản</p>
+                </div>
+                <div class="right-body-modal1">
+                  <div class="header-form">
+                    <div><img src="../assets/images/Avatar-account.png" alt=""></div>
+                    <div class="up-loand-file">
+                      <div><img class="icon-upload-img" src="../assets/icons/upload-cloud-icon.png" alt=""></div>
+                      <div>
+                        <p class="lorem"> <input type="file" class="upload-img"> or drag and drop <br> SVG, PNG, JPG or
+                          GIF (max. 400x400px)</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="body1">
+                    <div class="block block-input">
+                      <label for="">Họ và tên</label>
+                      <input id="edit-name" type="text" placeholder="Nhập tên của bạn">
+                      <div id="error-name"></div>
+                    </div>
+                    <div style="display: flex; justify-content: space-between;">
+                      <div class=" block block-input">
+                        <label for="">Ngày sinh</label>
+                        <input id="edit-date" type="date" placeholder="Nhập tên của bạn">
+                        <div id="error-date"></div>
+                      </div>
+                      <div class=" block block-input">
+                        <label for="">Số điện thoại</label>
+                        <div class="container-input-phone">
+                          <img class="icon phone" src="../assets/icons/phone-icon.png" alt="">
+                          <input id="edit-phone" class="" type="text">
+                        </div>
+                        <div id="error-phone"></div>
+                      </div>
+                    </div>
+                    <div style="display: flex; justify-content: space-between;">
+                      <div class=" block block-input">
+                        <label for="">Email</label>
+                        <div class="block-email">
+                          <img class="mail-icon" src="../assets/icons/mail-icon.png" alt="">
+                          <input id="edit-email" class="input-email" type="email" placeholder="Nhập email của bạn">
+                        </div>
+                        <div id="error-email"></div>
+                      </div>
+                      <div class=" block block-input">
+                        <label for="">Quê quán</label>
+                        <div class="container-input-contry">
+                          <img class="icon map" src="../assets/icons/map-icon.png" alt="">
+                          <input id="edit-contry" type="text">
+                        </div>
+                        <div id="error-contry"></div>
+                      </div>
+                    </div>
+                    <div class="block block-input">
+                      <label for="">Loại tài khoản</label>
+                      <select name="" id="edit-account-type">
+                        <option value="Sinh viên">Sinh viên</option>
+                        <option value="Nhà trường">Nhà trường</option>
+                        <option value="Giảng viên">Giảng viên</option>
+                        <option value="Trợ giảng">Trợ giảng</option>
+                        <option value="Nhân viên dịch vụ">Nhân viên dịch vụ</option>
+                      </select>
+                      <div id="error-account-type"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="body-form2" style="display: flex;">
+                <div class="left-body-modal2">
+                  <div>Thông tin sinh viên</div>
+                  <p>Cập nhật thông tin liên quan đến loại tài khoản</p>
+                </div>
+                <div class="right-body-modal2">
+                  <div class="body2">
+                    <label for="">Trường</label>
+                    <select class="select-Specialized" name="" id="edit-school">
+                      <option value="PTIT">PTIT</option>
+                      <option value="HUST">Hust</option>
+                      <option value="PHENIKAA">Phenikaa</option>
+                    </select>
+                    <div style="display: flex; justify-content: space-between;">
+                      <div class=" block block-input">
+                        <label for="">Mã sinh viên</label>
+                        <input id="edit-student-code" type="text">
+                        <div id="error-student-code"></div>
+                      </div>
+                      <div class=" block block-input">
+                        <label for="yearStudiesInput">Khoá học</label>
+                        <input id="edit-year-studies" type="text">
+                        <div id="error-year-studies"></div>
+                      </div>
+                    </div>
+                    <div class="block block-input">
+                      <label for="">Chuyên nghành </label>
+                      <select class="select-Specialized" name="" id="edit-industry">
+                        <option value="CTNN">CNTT</option>
+                        <option value="MAKETING">Maketting</option>
+                        <option value="MẠNG CNN">Mạng CNN</option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              </tbody>
+              <tfoot>
+                <div class="block-button">
+                  <button class="btn-cancel" id="btn-cancel">Huỷ</button>
+                  <button class="btn-add-account" id="btn-save-accounts">Cập nhật tài khoản</button>
+                </div>
+              </tfoot>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <script src="../js/detailAccount.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+
+</html>

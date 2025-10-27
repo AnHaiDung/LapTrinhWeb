@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link
+      rel="shortcut icon"
+      href="https://learn.rikkeiacademy.com/favicon.ico.png"
+    />
+    <link rel="stylesheet" href="../css/Update_course_information.css" />
+    <title>Cập Nhật thông tin khóa học</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div class="list-header">
+          <p id="home" style="display: flex; align-items: center; gap: 12px">
+            <img src="../assets/icons/home-icon(elearning).png" alt="" /> Danh
+            sách khóa học
+          </p>
+          <ion-icon name="chevron-forward-outline"></ion-icon>
+          <p style="color: #932f08">Thông tin khóa học</p>
+        </div>
+        <div class="head-update">
+          <p>Cập nhật thông tin khóa học</p>
+          <div class="btn-update">
+            <button class="btn-cancel">Hủy</button>
+            <button id="btn-review">
+              <img src="../assets/icon/review(elearning).png" alt="" /> Xem thử
+              giao diện
+            </button>
+            <button class="btn-save">Lưu cập nhật</button>
+          </div>
+        </div>
+        <div class="diven"></div>
+      </div>
+      <div class="main">
+        <div class="sidebar">
+          <a class="active" href="">Thông tin chung</a>
+          <div class="block-link">
+            <a href="../pages/Curriculum.html">Chương trình học </a>
+            <div></div>
+          </div>
+          <div class="block-link">
+            <a href="../pages/FAQ.html">FAQ </a>
+            <div></div>
+          </div>
+          <div class="block-link">
+            <a href="../pages/update_course_student.html">Học viên </a>
+            <div></div>
+          </div>
+        </div>
+        <div class="main-content">
+          <p class="title">Thông tin chung</p>
+          <img
+            id="course-banner"
+            src="../assets/images/image detal(elearning).png"
+            alt=""
+          />
+          <div class="block-info-name">
+            <label for="course-name">Tên khóa học</label>
+            <input id="course-name" type="text" />
+          </div>
+          <div class="block-info-name">
+            <label for="study-object">Đối tượng học</label>
+            <input id="study-object" type="text" />
+          </div>
+          <div class="block-info">
+            <div class="info-son">
+              <label for="major">Ngành nghề</label>
+              <select class="select-info" id="major" name="major">
+                <option value="Công nghệ thông tin">Công nghệ thông tin</option>
+                <option value="Quản trị kinh doanh">Quản trị kinh doanh</option>
+                <option value="Marketing">Marketing</option>
+                <option value="Thiết kế">Thiết kế</option>
+              </select>
+            </div>
+            <div class="info-son">
+              <label for="organization">Trung tâm</label>
+              <select class="select-info" id="organization" name="organization">
+                <option value="Rikkei Academy">Rikkei Academy</option>
+                <option value="CodeGym">CodeGym</option>
+                <option value="FUNiX">FUNiX</option>
+                <option value="TechMaster">TechMaster</option>
+                <option value="FPT Software">FPT Software</option>
+                <option value="FPT">FPT</option>
+              </select>
+            </div>
+          </div>
+          <div class="info-describe">
+            <label for="description">Mô tả khóa học</label>
+            <textarea id="description" rows="4"></textarea>
+          </div>
+          <div id="box-skill">
+            <label for="skills">Các kĩ năng được học</label>
+            <div id="skills-container"></div>
+            <button id="add-skill-course">+ Thêm kỹ năng</button>
+          </div>
+          <div id="box-price">
+            <label for="course-cost">Mức giá</label>
+            <input
+              id="course-cost"
+              placeholder="Nhập mức tiền khóa học"
+              type="number"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../js/update_course_information.js"></script>
+  </body>
+</html>

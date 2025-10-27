@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thông tin chung</title>
+    <link rel="stylesheet" href="../css/general-information.css" />
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link
+    rel="shortcut icon"
+    href="https://learn.rikkeiacademy.com/favicon.ico.png"
+  />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div class="list-header">
+          <p id="home" style="display: flex; align-items: center; gap: 12px">
+            <img src="../assets/icons/home-icon.png" alt="" /> Danh sách khóa
+            học
+          </p>
+          <ion-icon name="chevron-forward-outline"></ion-icon>
+          <p>Thông tin khóa học</p>
+        </div>
+        <div class="head-update">
+          <p>Cập nhật thông tin khóa học</p>
+          <div class="btn-update">
+            <button class="btn-cancel">Hủy</button>
+            <button id="btn-save" class="btn-save">Lưu cập nhật</button>
+          </div>
+        </div>
+        <div class="diven"></div>
+      </div>
+      <div class="main">
+        <div class="sidebar">
+          <a class="active" href="../pages/general-information.html"
+            >Thông tin chung</a
+          >
+          <div class="block-link">
+            <a href="../pages/study-program.html">Chương trình học </a>
+          </div>
+          <div class="block-link">
+            <a href="../pages/input-request.html">Yêu cầu đầu vào </a>
+          </div>
+          <div class="block-link">
+            <a href="../pages/students.html">Học viên </a>
+          </div>
+          <a href="../pages/schedule-table.html">Lịch học</a>
+          <div class="block-link">
+            <a href="../pages/exam-schedule.html">Lịch thi </a>
+          </div>
+        </div>
+        <div class="main-content">
+          <p class="title">Thông tin chung</p>
+          <img src="../assets/images/img-info-e-learning.png" alt="" />
+          <div class="block-info-name">
+            <label for="course-name">Tên khóa học</label>
+            <input type="text" id="course-name" />
+          </div>
+          <div class="block-info">
+            <div class="info-son">
+              <label for="start-date">Ngày khai giảng</label>
+              <input type="date" id="start-date" />
+            </div>
+            <div class="info-son">
+              <label for="end-date">Ngày kết thúc</label>
+              <input type="date" id="end-date" />
+            </div>
+          </div>
+          <div class="block-info">
+            <div class="info-son">
+              <label for="hours">Số giờ học</label>
+              <input type="text" id="hours" />
+            </div>
+            <div class="info-son">
+              <label for="class-size">Sĩ số</label>
+              <input type="text" id="class-size" />
+            </div>
+          </div>
+          <div class="block-info">
+            <div class="info-son">
+              <label for="target-audience">Đối tượng học</label>
+              <select class="select-info" id="target-audience">
+                <option value="Mới bắt đầu">Mới bắt đầu</option>
+                <option value="Trung cấp">Trung cấp</option>
+                <option value="Nâng cao">Nâng cao</option>
+              </select>
+            </div>
+            <div class="info-son">
+              <label for="center">Trung tâm</label>
+              <select class="select-info" id="center">
+                <option value="Rikkei Academy">Rikkei Academy</option>
+                <option value="FPT Education">FPT Education</option>
+                <option value="VNG Academy">VNG Academy</option>
+              </select>
+            </div>
+          </div>
+          <div class="info-job">
+            <label for="job-field">Ngành nghề</label>
+            <select id="job-field">
+              <option value="Công nghệ thông tin">Công nghệ thông tin</option>
+              <option value="Kinh doanh">Kinh doanh</option>
+              <option value="Thiết kế">Thiết kế</option>
+            </select>
+          </div>
+          <div class="info-describe">
+            <label for="description">Mô tả khóa học</label>
+            <input type="text" id="description" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../js/general-information.js"></script>
+  </body>
+</html>

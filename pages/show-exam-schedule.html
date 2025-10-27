@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chi tiết khóa học</title>
+    <link rel="stylesheet" href="../css/show-exam-schedule.css" />
+    <link
+      href="https://unpkg.com/ionicons@7.1.0/dist/ionicons.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link
+    rel="shortcut icon"
+    href="https://learn.rikkeiacademy.com/favicon.ico.png"
+  />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar bên trái -->
+      <div class="sidebar">
+        <div class="sidebar-top">
+          <img
+            src="../assets/images/logoPhenika-block-left.png"
+            alt="Logo"
+            class="logo"
+          />
+          <div class="search-bar">
+            <img
+              src="../assets/icons/search.png"
+              alt="Search"
+              class="search-icon"
+            />
+            <input type="text" placeholder="Tìm kiếm" />
+          </div>
+          <div class="menu">
+            <a href="../pages/account-details.html" class="menu-item">
+              <ion-icon class="icon" name="people-outline"></ion-icon> Tài khoản
+            </a>
+            <a href="../partners.html" class="menu-item">
+              <img class="icon" src="../assets/icons/hand-icon.png" alt="" />
+              Đối tác
+            </a>
+            <a href="../pages/e-learning-course.html" class="menu-item">
+              <img
+                class="icon"
+                src="../assets/icons/Video-elearning.png"
+                alt=""
+              />
+              Khóa học (E-learning)
+            </a>
+            <a
+              href="../pages/office-course-manager.html"
+              class="menu-item active"
+              id="learning-course"
+            >
+              <img class="icon" src="../assets/icons/class-icon.png" alt="" />
+              Lớp học offline
+            </a>
+            <a href="../exams.html" class="menu-item">
+              <img class="icon" src="../assets/icons/Exam-icon.png" alt="" /> Kỳ
+              thi
+            </a>
+            <a href="../certificates.html" class="menu-item">
+              <img
+                class="icon"
+                src="../assets/icons/certificate-icon.png"
+                alt=""
+              />
+              Chứng chỉ
+            </a>
+            <a href="../financial-reports.html" class="menu-item">
+              <img class="icon" src="../assets/icons/report-icon.png" alt="" />
+              Báo cáo tài chính
+            </a>
+            <a href="../infrastructure.html" class="menu-item">
+              <img
+                class="icon"
+                src="../assets/icons/Buildings-icon.png"
+                alt=""
+              />
+              Cơ sở hạ tầng
+            </a>
+            <a href="../news.html" class="menu-item">
+              <img class="icon" src="../assets/icons/news-icon.png" alt="" />
+              Tin tức, thông báo
+            </a>
+            <a href="../settings.html" class="menu-item">
+              <img class="icon" src="../assets/icons/setting-icon.png" alt="" />
+              Cấu hình
+            </a>
+          </div>
+        </div>
+        <div class="sidebar-bottom">
+          <img
+            src="../assets/images/Avatar.png"
+            alt="Logout"
+            class="logout-icon"
+          />
+          <div class="user-info">
+            <div class="user-details">
+              <p class="user-name">Trần Hữu Nam</p>
+              <img src="../assets/icons/Icon-out.png" alt="" />
+            </div>
+            <p class="user-email">namtran94@phenikaa.com</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Phần nội dung chính -->
+      <div class="main-content">
+        <!-- Breadcrumb và tiêu đề -->
+        <div class="breadcrumb">
+          <img src="../assets/icons/home-icon.png" alt="Home" />
+          <ion-icon name="chevron-forward-outline"></ion-icon>
+          <span class="breadcrumb-text">Danh sách khóa học</span>
+          <ion-icon name="chevron-forward-outline"></ion-icon>
+          <span class="breadcrumb-text">Nhập môn lập trình C++</span>
+        </div>
+        <div class="header">
+          <h1>Nhập môn lập trình C++</h1>
+          <div>
+            <button class="btn-copy">
+              <ion-icon name="copy-outline"></ion-icon> Nhân bản khóa học
+            </button>
+            <button id="btn-update" class="btn-update">
+              <ion-icon name="create-outline"></ion-icon> Cập nhật thông tin
+            </button>
+          </div>
+        </div>
+        <!-- Số lượng người dùng -->
+        <div class="list-account">
+          <div id="general-information" class="box-list">
+            <p>Thông tin chung</p>
+          </div>
+          <div id="study-program" class="box-list">
+            <p>Chương trình học</p>
+          </div>
+          <div id="input-request" class="box-list">
+            <p>Yêu cầu đầu vào</p>
+          </div>
+          <div id="students" class="box-list">
+            <p>Học viên</p>
+            <p class="number-user">2</p>
+          </div>
+          <div id="exam-schedule" class="box-list-active">
+            <p>Lịch thi</p>
+          </div>
+        </div>
+        <!-- Thông tin chung -->
+        <section class="block-exam">
+          <p class="title-exam">Lịch thi</p>
+          <div class="block-info">
+            <!-- <div class="block-info-detail">
+              <div class="detail-left">
+                <img src="../assets/icons/calendar-exam.png" alt="" />
+              </div>
+              <div class="detail-right">
+                <p class="date">12/12/2025</p>
+                <div class="exam">
+                  <p>Thi giữa kỳ</p>
+                  <img src="../assets/icons/external-link.png" alt="" />
+                </div>
+                <p class="paragraph">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                  laboris nisi ut aliquip ex ea commodo consequat.
+                </p>
+              </div>
+            </div>
+            <div class="block-info-detail">
+              <div class="detail-left-finish">
+                <img src="../assets/icons/Calendar-exam-finish.png" alt="" />
+              </div>
+              <div class="detail-right">
+                <p class="date">12/12/2025</p>
+                <div class="exam">
+                  <p>Thi cuối kỳ</p>
+                  <img src="../assets/icons/external-link.png" alt="" />
+                </div>
+                <p class="paragraph">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                  laboris nisi ut aliquip ex ea commodo consequat.
+                </p>
+              </div>
+            </div> -->
+          </div>
+        </section>
+      </div>
+    </div>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script src="../js/show-exam-schedule.js"></script>
+  </body>
+</html>

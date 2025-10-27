@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/modal_admin_exam.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link
+    rel="shortcut icon"
+    href="https://learn.rikkeiacademy.com/favicon.ico.png"
+  />
+</head>
+<body>
+
+<div class="modal-admin-exam">
+    <div class="modal-content">
+        <div class="modal-header">
+            <div class="header">Thêm kỳ thi</div>
+            <div class="close-btn">X</div>
+        </div>
+
+        <div class="modal-body">
+            <div class="information">
+                <p>Thông tin chung</p>
+                <p class="under-text">Cập nhật thông tin kỳ thi</p>
+            </div>
+            <div class="from">
+                <label for="exam-course">Khóa học</label>
+                <select class="input" name="exam-course" id="">
+                    <option value="">Nhập môn lập trình C++</option>
+                    <option value="">Nhập môn lập trình Python</option>
+                </select>
+
+                <label for="exam-name">Tên kỳ thi</label>
+                <input class="input" type="text" id="exam-name" placeholder="Nhập tên kỳ thi">
+
+                <!-- <label for="exam-name">Tên đối tác</label>
+                <input class="input" type="text" id="exam-name" placeholder="Nhập tên đối tác"> -->
+
+                <label for="exam-date">Ngày thi</label>
+                <input class="input" type="date" id="exam-date">
+
+                <label for="exam-description">Mô tả kỳ thi</label>
+                <input class="input" type="text" id="exam-description" placeholder="Nhập mô tả khóa học của bạn">
+            </div>
+        </div>
+
+        <div class="modal-footer">
+            <button class="cancel-btn">Hủy</button>
+            <button class="submit-btn">Tạo kỳ thi</button>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

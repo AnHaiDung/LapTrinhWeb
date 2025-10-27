@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yêu cầu đầu vào</title>
+    <link rel="stylesheet" href="../css/show-input-request.css" />
+    <link
+      href="https://unpkg.com/ionicons@7.1.0/dist/ionicons.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link
+    rel="shortcut icon"
+    href="https://learn.rikkeiacademy.com/favicon.ico.png"
+  />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar bên trái -->
+      <div class="sidebar">
+        <div class="sidebar-top">
+          <img
+            src="../assets/images/logoPhenika-block-left.png"
+            alt="Logo"
+            class="logo"
+          />
+          <div class="search-bar">
+            <img
+              src="../assets/icons/search.png"
+              alt="Search"
+              class="search-icon"
+            />
+            <input type="text" placeholder="Tìm kiếm" />
+          </div>
+          <div class="menu">
+            <a href="../pages/account-details.html" class="menu-item">
+              <ion-icon class="icon" name="people-outline"></ion-icon> Tài khoản
+            </a>
+            <a href="../partners.html" class="menu-item">
+              <img class="icon" src="../assets/icons/hand-icon.png" alt="" />
+              Đối tác
+            </a>
+            <a href="../e-learning-course.html" class="menu-item">
+              <img
+                class="icon"
+                src="../assets/icons/Video-elearning.png"
+                alt=""
+              />
+              Khóa học (E-learning)
+            </a>
+            <a
+              href="../pages/office-course-manager.html"
+              class="menu-item active"
+              id="learning-course"
+            >
+              <img class="icon" src="../assets/icons/class-icon.png" alt="" />
+              Lớp học offline
+            </a>
+            <a href="../exams.html" class="menu-item">
+              <img class="icon" src="../assets/icons/Exam-icon.png" alt="" /> Kỳ
+              thi
+            </a>
+            <a href="../certificates.html" class="menu-item">
+              <img
+                class="icon"
+                src="../assets/icons/certificate-icon.png"
+                alt=""
+              />
+              Chứng chỉ
+            </a>
+            <a href="../financial-reports.html" class="menu-item">
+              <img class="icon" src="../assets/icons/report-icon.png" alt="" />
+              Báo cáo tài chính
+            </a>
+            <a href="../infrastructure.html" class="menu-item">
+              <img
+                class="icon"
+                src="../assets/icons/Buildings-icon.png"
+                alt=""
+              />
+              Cơ sở hạ tầng
+            </a>
+            <a href="../news.html" class="menu-item">
+              <img class="icon" src="../assets/icons/news-icon.png" alt="" />
+              Tin tức, thông báo
+            </a>
+            <a href="../settings.html" class="menu-item">
+              <img class="icon" src="../assets/icons/setting-icon.png" alt="" />
+              Cấu hình
+            </a>
+          </div>
+        </div>
+        <div class="sidebar-bottom">
+          <img
+            src="../assets/images/Avatar.png"
+            alt="Logout"
+            class="logout-icon"
+          />
+          <div class="user-info">
+            <div class="user-details">
+              <p class="user-name">Trần Hữu Nam</p>
+              <img src="../assets/icons/Icon-out.png" alt="" />
+            </div>
+            <p class="user-email">namtran94@phenikaa.com</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Phần nội dung chính -->
+      <div class="main-content">
+        <!-- Breadcrumb và tiêu đề -->
+        <div class="breadcrumb">
+          <img src="../assets/icons/home-icon.png" alt="Home" />
+          <ion-icon name="chevron-forward-outline"></ion-icon>
+          <span class="breadcrumb-text">Danh sách khóa học</span>
+          <ion-icon name="chevron-forward-outline"></ion-icon>
+          <span class="breadcrumb-text">Nhập môn lập trình C++</span>
+        </div>
+        <div class="header">
+          <h1>Nhập môn lập trình C++</h1>
+          <div>
+            <button class="btn-copy">
+              <ion-icon name="copy-outline"></ion-icon> Nhân bản khóa học
+            </button>
+            <button id="btn-update" class="btn-update">
+              <ion-icon name="create-outline"></ion-icon> Cập nhật thông tin
+            </button>
+          </div>
+        </div>
+        <!-- Số lượng người dùng -->
+        <div class="list-account">
+          <div id="general-information" class="box-list">
+            <p>Thông tin chung</p>
+          </div>
+          <div id="study-program" class="box-list">
+            <p>Chương trình học</p>
+          </div>
+          <div id="input-request" class="box-list-active">
+            <p>Yêu cầu đầu vào</p>
+          </div>
+          <div id="students" class="box-list">
+            <p>Học viên</p>
+            <p class="number-user">2</p>
+          </div>
+          <div id="exam-schedule" class="box-list">
+            <p>Lịch thi</p>
+          </div>
+        </div>
+        <section class="input-reques">
+          <p class="title-reques">Yêu cầu đầu vào</p>
+          <div class="block-reques">
+            <div class="left">
+              <img src="../assets/icons/Icon-wrap.png" alt="" />
+            </div>
+            <div class="right">
+              <p class="title-right">Đối tượng tuyển sinh</p>
+              <p class="paragraph">
+                Từ 18 tuổi trở lên <br />
+                Học sinh vừa tốt nghiệp THPT <br />
+                Sinh viên các trường Cao đẳng, Đại học <br />
+                Người đã có bằng Đại học, Cao đẳng, Trung cấp,… <br />
+                Cán bộ công chức, người đang làm việc trong cơ quan, tổ chức,
+                doanh nghiệp nhà nước, tư nhân,…đã có bằng THPT hoặc tương đương
+                trở lên
+              </p>
+            </div>
+          </div>
+          <div class="block-reques">
+            <div class="left">
+              <img src="../assets/icons/Icon-wrap.png" alt="" />
+            </div>
+            <div class="right">
+              <p class="title-right">Hồ sơ xét tuyển</p>
+              <p class="paragraph">
+                01 Phiếu đăng ký tuyển sinh (theo mẫu của Rikkei Academy) <br />
+                02 Bản photo bằng tốt nghiệp THPT hoặc giấy chứng nhận tốt
+                nghiệp THPT tạm thời <br />
+                02 Bản sao hợp lệ Học bạ THPT <br />
+                02 Bản photo Giấy khai sinh
+              </p>
+            </div>
+          </div>
+          <div class="block-reques">
+            <div class="left">
+              <img src="../assets/icons/Icon-wrap.png" alt="" />
+            </div>
+            <div class="right">
+              <p class="title-right">Phương thức xét tuyển</p>
+              <p class="paragraph">
+                Xét điểm trung bình học bạ THPT. <br />
+                Xét điểm tổ hợp 3 môn thi THPT Quốc gia.
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script src="../js/show-input-request.js"></script>
+  </body>
+</html>

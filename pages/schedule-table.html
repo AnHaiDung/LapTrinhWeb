@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lịch học</title>
+    <link rel="stylesheet" href="../css/schedule-table.css" />
+    <!-- THÊM FONT AWESOME ĐỂ HIỂN THỊ ICON -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link
+      rel="shortcut icon"
+      href="https://learn.rikkeiacademy.com/favicon.ico.png"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div class="list-header">
+          <p id="home" style="display: flex; align-items: center; gap: 12px">
+            <img src="../assets/icons/home-icon.png" alt="" /> Danh sách khóa
+            học
+          </p>
+          <ion-icon name="chevron-forward-outline"></ion-icon>
+          <p>Thông tin khóa học</p>
+        </div>
+        <div class="head-update">
+          <p>Cập nhật thông tin khóa học</p>
+          <div class="btn-update">
+            <button id="btn-cancel-header" class="btn-cancel">Hủy</button>
+            <button id="btn-save" class="btn-save">Lưu cập nhật</button>
+          </div>
+        </div>
+        <div class="diven"></div>
+      </div>
+      <div class="main">
+        <div class="sidebar">
+          <a href="../pages/general-information.html">Thông tin chung</a>
+          <div class="block-link">
+            <a href="../pages/study-program.html">Chương trình học </a>
+          </div>
+          <div class="block-link">
+            <a href="../pages/input-request.html">Yêu cầu đầu vào </a>
+          </div>
+          <div class="block-link">
+            <a href="../pages/students.html">Học viên </a>
+          </div>
+          <a
+            class="active"
+            href="../pages/schedule-table.html"
+            style="color: #932f08"
+            >Lịch học</a
+          >
+          <div class="block-link">
+            <a href="../pages/exam-schedule.html">Lịch thi </a>
+          </div>
+        </div>
+        <div class="content-main">
+          <div class="header-table-container">
+            <div>
+              <p class="header-table-container-left">Lịch học</p>
+            </div>
+            <div class="header-table-container-right">
+              <button id="btn-download-excel" class="btn-header">
+                <img class="cloud" src="../assets/icons/download.png" alt="" />
+                <p>Tải danh sách excel</p>
+              </button>
+              <button id="btn-add-schedule" class="add-studen">
+                + Thêm lịch học
+              </button>
+            </div>
+          </div>
+          <div class="info-table">
+            <div class="week-now">Tuần này</div>
+            <div class="full">Toàn bộ</div>
+          </div>
+          <table id="lich-hoc">
+            <thead>
+              <tr>
+                <th>Lịch học</th>
+                <th>Thời gian</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>27/02/2025</td>
+                <td>09:00, Thứ hai, 27/02/2025</td>
+                <td>
+                  <i class="fas fa-trash-alt"></i>
+                  <i class="fas fa-edit"></i>
+                </td>
+              </tr>
+              <tr>
+                <td>01/03/2025</td>
+                <td>09:00, Thứ sáu, 01/03/2025</td>
+                <td>
+                  <i class="fas fa-trash-alt"></i>
+                  <i class="fas fa-edit"></i>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <!-- Modal Thêm lịch học -->
+    <div id="schedule-modal" class="modal-overlay">
+      <div class="modal">
+        <div class="modal-header">
+          <h3 id="modal-title">Thêm lịch học</h3>
+          <button id="btn-close-modal" class="close-btn">✕</button>
+        </div>
+        <div class="modal-body">
+          <div class="modal-row">
+            <div class="modal-field">
+              <label>Loại</label>
+              <select id="type-select">
+                <option>Lịch học</option>
+              </select>
+            </div>
+            <div class="modal-field">
+              <label>Lặp lại</label>
+              <select id="repeat-select">
+                <option>Cùng ngày, giờ hằng tuần</option>
+              </select>
+            </div>
+          </div>
+          <div class="modal-row">
+            <div class="modal-field">
+              <label>Giờ bắt đầu</label>
+              <input id="time-input" type="text" placeholder="09:00" />
+            </div>
+            <div class="modal-field">
+              <label>Ngày</label>
+              <input id="date-input" type="date" />
+            </div>
+          </div>
+        </div>
+        <div class="diven-form"></div>
+        <div class="modal-footer">
+          <button id="btn-cancel-modal" class="btn-cancel">Hủy</button>
+          <button id="btn-add-modal" class="btn-add">Thêm lịch học</button>
+        </div>
+      </div>
+    </div>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../js/schedule-table.js"></script>
+  </body>
+</html>

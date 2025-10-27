@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chi tiết khóa học</title>
+    <link rel="stylesheet" href="../css/show-students.css" />
+    <link
+      href="https://unpkg.com/ionicons@7.1.0/dist/ionicons.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link
+    rel="shortcut icon"
+    href="https://learn.rikkeiacademy.com/favicon.ico.png"
+  />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar bên trái -->
+      <div class="sidebar">
+        <div class="sidebar-top">
+          <img
+            src="../assets/images/logoPhenika-block-left.png"
+            alt="Logo"
+            class="logo"
+          />
+          <div class="search-bar">
+            <img
+              src="../assets/icons/search.png"
+              alt="Search"
+              class="search-icon"
+            />
+            <input type="text" placeholder="Tìm kiếm" />
+          </div>
+          <div class="menu">
+            <a href="../pages/account-details.html" class="menu-item">
+              <ion-icon class="icon" name="people-outline"></ion-icon> Tài khoản
+            </a>
+            <a href="../partners.html" class="menu-item">
+              <img class="icon" src="../assets/icons/hand-icon.png" alt="" />
+              Đối tác
+            </a>
+            <a href="../e-learning-course.html" class="menu-item">
+              <img
+                class="icon"
+                src="../assets/icons/Video-elearning.png"
+                alt=""
+              />
+              Khóa học (E-learning)
+            </a>
+            <a
+              href="../pages/office-course-manager.html"
+              class="menu-item active"
+              id="learning-course"
+            >
+              <img class="icon" src="../assets/icons/class-icon.png" alt="" />
+              Lớp học offline
+            </a>
+            <a href="../exams.html" class="menu-item">
+              <img class="icon" src="../assets/icons/Exam-icon.png" alt="" /> Kỳ
+              thi
+            </a>
+            <a href="../certificates.html" class="menu-item">
+              <img
+                class="icon"
+                src="../assets/icons/certificate-icon.png"
+                alt=""
+              />
+              Chứng chỉ
+            </a>
+            <a href="../financial-reports.html" class="menu-item">
+              <img class="icon" src="../assets/icons/report-icon.png" alt="" />
+              Báo cáo tài chính
+            </a>
+            <a href="../infrastructure.html" class="menu-item">
+              <img
+                class="icon"
+                src="../assets/icons/Buildings-icon.png"
+                alt=""
+              />
+              Cơ sở hạ tầng
+            </a>
+            <a href="../news.html" class="menu-item">
+              <img class="icon" src="../assets/icons/news-icon.png" alt="" />
+              Tin tức, thông báo
+            </a>
+            <a href="../settings.html" class="menu-item">
+              <img class="icon" src="../assets/icons/setting-icon.png" alt="" />
+              Cấu hình
+            </a>
+          </div>
+        </div>
+        <div class="sidebar-bottom">
+          <img
+            src="../assets/images/Avatar.png"
+            alt="Logout"
+            class="logout-icon"
+          />
+          <div class="user-info">
+            <div class="user-details">
+              <p class="user-name">Trần Hữu Nam</p>
+              <img src="../assets/icons/Icon-out.png" alt="" />
+            </div>
+            <p class="user-email">namtran94@phenikaa.com</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Phần nội dung chính -->
+      <div class="main-content">
+        <!-- Breadcrumb và tiêu đề -->
+        <div class="breadcrumb">
+          <img src="../assets/icons/home-icon.png" alt="Home" />
+          <ion-icon name="chevron-forward-outline"></ion-icon>
+          <span class="breadcrumb-text">Danh sách khóa học</span>
+          <ion-icon name="chevron-forward-outline"></ion-icon>
+          <span class="breadcrumb-text">Nhập môn lập trình C++</span>
+        </div>
+        <div class="header">
+          <h1>Nhập môn lập trình C++</h1>
+          <div>
+            <button class="btn-copy">
+              <ion-icon name="copy-outline"></ion-icon> Nhân bản khóa học
+            </button>
+            <button id="btn-update" class="btn-update">
+              <ion-icon name="create-outline"></ion-icon> Cập nhật thông tin
+            </button>
+          </div>
+        </div>
+        <!-- Số lượng người dùng -->
+        <div class="list-account">
+          <div id="general-information" class="box-list">
+            <p>Thông tin chung</p>
+          </div>
+          <div id="study-program" class="box-list">
+            <p>Chương trình học</p>
+          </div>
+          <div id="input-request" class="box-list">
+            <p>Yêu cầu đầu vào</p>
+          </div>
+          <div id="students" class="box-list-active">
+            <p>Học viên</p>
+            <p class="number-user">2</p>
+          </div>
+          <div id="exam-schedule" class="box-list">
+            <p>Lịch thi</p>
+          </div>
+        </div>
+        <div class="table-container">
+          <div class="header-table-container">
+            <div>
+              <p class="header-table-container-left">
+                Học viên <span class="number-studen">18</span>
+              </p>
+            </div>
+            <div class="header-table-container-right">
+              <!-- <button class="btn-header">
+                <img class="cloud" src="../assets/icons/download.png" alt="" />
+                <p>Tải danh sách excel</p>
+              </button>
+              <button class="add-studen">+ Thêm học viên</button> -->
+            </div>
+          </div>
+          <table class="user-table">
+            <thead>
+              <tr>
+                <th class="header-table"><input type="checkbox" /></th>
+                <th class="header-table">Mã học viên</th>
+                <th class="header-table">Tên học viên</th>
+                <th class="header-table">Email</th>
+                <th class="header-table"></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><input type="checkbox" /></td>
+                <td>TK002341</td>
+                <td class="td-name">
+                  <img
+                    class="avatar-students"
+                    src="../assets/images/Avatar-students.png"
+                    alt=""
+                  />
+                  Nguyễn Băng Qua
+                </td>
+                <td>haidung@gmail.com</td>
+                <td class="actions">
+                  <img
+                    src="../assets/icons/trash-icon.png"
+                    alt="Xoá"
+                    title="Xoá"
+                  />
+                  <img src="../assets/icons/pen.png" alt="Sửa" title="Sửa" />
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <!-- PHÂN TRANG -->
+          <div class="pagination">
+            <button class="page-btn prev" disabled>
+              <ion-icon name="chevron-back-outline"></ion-icon> Trang trước
+            </button>
+            <span class="page-info">Trang 1 trong 2</span>
+            <button class="page-btn next">
+              Trang sau <ion-icon name="chevron-forward-outline"></ion-icon>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script src="../js/show-students.js"></script>
+  </body>
+</html>

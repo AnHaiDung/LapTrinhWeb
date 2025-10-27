@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quản lí dối tác</title>
+
+  <link rel="stylesheet" href="../css/home_of_partner.css" />
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="shortcut icon" href="https://learn.rikkeiacademy.com/favicon.ico.png" />
+</head>
+
+<body>
+  <div class="container">
+    <div class="body-container">
+      <div class="body-left">
+        <div class="nav">
+          <div class="body-top-nav">
+            <div>
+              <img class="logo-university" src="../assets/icons/Logo phenikaa.png" alt="" />
+            </div>
+            <div class="body-search">
+              <img class="icon-search" src="../assets/icons/search.png" alt="" />
+              <input class="iput-search" type="text" placeholder=" Tìm kiếm" />
+            </div>
+            <div class="list-link">
+              <div class="link">
+                <ion-icon class="icon" name="people-outline"></ion-icon>
+                <a href="./account.html">Tài khoản</a>
+              </div>
+              <div class="link active">
+                <img class="icon" src="../assets/icons/hand-icon.png" alt="" />
+                <a style="  color: #932F08;" href="./home_of_partner.html">Đối tác</a>
+              </div>
+              <div class="link">
+                <img class="icon" src="../assets/icons/Video-elearning.png" alt="" />
+                <a href="../pages/elearning.html">Khóa học (E-learning)</a>
+              </div>
+              <div class="link">
+                <img class="icon" src="../assets/icons/class-icon.png" alt="" />
+                <a href="./office-course-manager.html">Lớp học offline</a>
+              </div>
+              <div class="link">
+                <img class="icon" src="../assets/icons/Exam-icon.png" alt="" />
+                <a href="./exam_manager.html">Kỳ thi</a>
+              </div>
+              <div class="link">
+                <img class="icon" src="../assets/icons/certificate-icon.png" alt="" />
+                <a href="certificate_management.html">Chứng chỉ</a>
+              </div>
+              <div class="link">
+                <img class="icon" src="../assets/icons/report-icon.png" alt="" />
+                <a>Báo cáo tài chính</a>
+              </div>
+              <div class="link">
+                <img class="icon" src="../assets/icons/Buildings-icon.png" alt="" />
+                <a>Cơ sở hạ tầng</a>
+              </div>
+              <div class="link">
+                <img class="icon" src="../assets/icons/news-icon.png" alt="" />
+                <a>Tin tức, thông báo</a>
+              </div>
+              <div class="link">
+                <img class="icon" src="../assets/icons/setting-icon.png" alt="" />
+                <a>Cấu hình</a>
+              </div>
+            </div>
+          </div>
+          <div class="body-bottom-nav">
+            <div class="logo-user">
+              <img id="img-user-login" src="" alt="">
+            </div>
+            <div class="body-name-email">
+              <div class="name-out">
+                <p class="name-userLogin" id="name-user-login"></p>
+                <img class="log-out" id="log-out" src="../assets/icons/Icon-out.png" alt="">
+              </div>
+              <div class="email-user-login" id="email-user-login"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="body-right">
+        <header class="header-content">
+          <!-- Đầu của Content -->
+          <div class="header-title">
+            <img src="../assets/icons/home-icon(elearning).png" alt="" />
+            <img src="../assets/icons/chevron-right-icon.png" alt="" />
+            <p>Tài khoản</p>
+            <img src="../assets/icons/chevron-right-icon.png" alt="" />
+            <p>Danh sách đối tác</p>
+          </div>
+          <!-- Thêm tài khoản -->
+          <div class="title-body">
+            <div class="title">Danh sách đối tác</div>
+            <div style="display: flex; gap: 12px">
+              <div class="excel">
+                <div class="logo-excel">
+                  <img id="excel" src="../assets/icons/excel-logo.png" alt="" />
+                </div>
+                <p>Xuất danh sách</p>
+              </div>
+              <select class="select" name="" id="">
+                <option value="">Nhập từ file</option>
+                <option value="">ACN</option>
+              </select>
+              <button id="btn-add-partner" class="btn-add-account">+ Thêm đối tác</button>
+
+            </div>
+          </div>
+        </header>
+        <!-- Số lượng người dùng -->
+        <div class="list-account"></div>
+        <!-- Tìm kiếm và lọc -->
+        <div class="filter-search">
+          <div class="filter">
+          </div>
+          <div class="search-user">
+            <img class="icon-search" src="../assets/icons/search.png" alt="" />
+            <input class="iput-search" placeholder="Tìm kiếm" type="text" id="search-input-partner" />
+          </div>
+        </div>
+        <!-- Bảng dữ liệu  -->
+        <div class="table-container">
+          <table class="user-table">
+            <thead>
+              <tr>
+                <th class="header-table"><input type="checkbox" /></th>
+                <th class="header-table">Mã đối tác</th>
+                <th class="header-table">Tên đối tác</th>
+                <th class="header-table">Chuyên ngành</th>
+                <th class="header-table">Số khóa học</th>
+                <th class="header-table">Số hotline</th>
+                <th class="header-table" colspan="2">Địa chỉ văn phòng</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-render-partner">
+
+            </tbody>
+          </table>
+          <!-- PHÂN TRANG -->
+                    <div class="pagination">
+                        <button class="page-btn prev" id="btnPrev" >Trang trước</button>
+                    <p class="page-info">
+                            Trang
+                  <span id="number-page"></span>
+                            trong 
+                    <span id="total-page"></span>
+                  </p>
+                <button class="page-btn next" id="btnNext">Trang sau</button>
+              </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  </div>
+  </div>
+  <!--popup xóa-->
+  <div class="overlay" id="deletePopup">
+    <div class="popup">
+      <h3 class="popup-title">Xác nhận</h3>
+      <p class="popup-message">
+        Bạn có chắc chắn muốn xóa đối tác này không ?
+      </p>
+      <div class="popup-actions">
+        <button class="btn-cancel">Hủy</button>
+        <button class="btn-delete">Xóa đối tác</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!--Pop up thêm đối tác-->
+  <div class="modal-overlay " id="modal-add-partner" style="display: none;">
+      <form action="" class="modal" id="form-add">
+        <!-- Bên trái -->
+        <div class="modal-left">
+          <h1 class="title-header">Thêm đối tác</h1>
+          <h3 class="title-content">Thông tin chung</h3>
+          <p class="title">Cập nhật thông tin chung về đối tác</p>
+        </div>
+        <!-- Vạch ngăn -->
+        <div class="modal-divider"></div>
+
+        <!-- Bên phải -->
+        <div class="modal-right">
+          <div class="modal-header">
+            <span class="modal-close" id="modal-close">x</span>
+          </div>
+          <div class="header">
+            <img class="icon-upload-img" src="../assets/images/Avatar-1.png " alt="Avatar" class="avatar" />
+            <div class="upload-box">
+              <div class="upload-content">
+                <img class="icon-upload" src="../assets/icons/upload-cloud-icon.png" alt="upload" />
+                <input type="file" class="click" id="imgPartner">Click to upload</input>
+                <p>or drag and drop</p>
+              </div>
+              <p>SVG, PNG, JPG or GIF (max. 400×400px)</p>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="partner-name">Tên đối tác</label>
+            <input type="text" id="partner-name" placeholder="Nhập tên đối tác" />
+          <div class="error-name error-text"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="Address">Địa chỉ văn phòng</label>
+            <input type="text" id="Address" placeholder="Nhập địa chỉ" />
+          <div class="error-address error-text"></div>
+
+          </div>
+
+          <div class="form-group">
+            <label for="  bsite">Website</label>
+            <input type="text" id="website" placeholder="Nhập địa chỉ website" />
+                      <div class="error-url error-text"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="hotline">Hotline</label>
+            <input type="text" id="hotline" placeholder="Nhập số điện thoại" />
+                      <div class="error-hotline error-text"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="emailPartner" placeholder="Nhập email đối tác" />
+                      <div class="error-email error-text"></div>
+          </div>
+          <div class="form-group">
+            <label for="specialized">Chuyên ngành</label>
+            <select id="specialized" multiple size="5">
+              <option value="CNTT">CNTT</option>
+              <option value="Marketing">Marketing</option>
+              <option value="Design">Design</option>
+              <option value="QTKD">QTKD</option>
+              <option value="Automotive">Automotive</option>
+            </select>
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-cancel-add" id="btn-cancel-add">Hủy</button>
+            <button class="btn btn-submit-add" id="btn-submit-add">Lưu đối tác</button>
+          </div>
+        </div>
+      </form>
+  </div>
+
+  <!--Pop up sửa đối tác-->
+  <div class="modal-overlay" id="editPartnerModal" style="display: none;">
+    <div class="modal">
+      <!-- Bên trái -->
+      <div class="modal-left">
+        <h1>Cập nhật thông tin đối tác</h1>
+        <h3>Thông tin chung</h3>
+        <p class="sub">Cập nhật thông tin đối tác hiện tại</p>
+      </div>
+
+      <!-- Vạch ngăn -->
+      <div class="modal-divider"></div>
+
+      <!-- Bên phải -->
+      <div class="modal-right">
+        <div class="modal-header">
+          <span class="modal-close" id="btn-close">x</span>
+        </div>
+        <div class="header">
+          <img src="../assets/images/Avatar-1.png" alt="Avatar" class="avatar" />
+          <div class="upload-box">
+            <div class="upload-content">
+              <img src="../assets/icons/upload-cloud-icon.png" alt="upload" />
+              <input type="file" class="click">Click to upload</input>
+              <p>or drag and drop</p>
+            </div>
+            <p>SVG, PNG, JPG or GIF (max. 400×400px)</p>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="edit-partner-name">Tên đối tác</label>
+          <input type="text" id="edit-partner-name" placeholder="Nhập tên đối tác" />
+          <div class="error-name-edit"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="edit-Address">Địa chỉ văn phòng</label>
+          <input type="text" id="edit-Address" placeholder="Nhập địa chỉ" />
+          <div class="error-address-edit"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="edit-website">Website</label>
+          <input type="text" id="edit-website" placeholder="Nhập địa chỉ website" />
+          <div class="error-url-edit"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="edit-hotline">Hotline</label>
+          <input type="text" id="edit-hotline" placeholder="Nhập số điện thoại" />
+          <div class="error-hotline-edit"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="edit-email">Email</label>
+          <input type="email" id="edit-email" placeholder="Nhập email đối tác" />
+          <div class="error-email-edit"></div>
+        </div>
+        <div class="form-group">
+          <label for="edit-specialized">Chuyên ngành</label>
+          <select id="edit-specialized" multiple>
+            <option value="CNTT">CNTT</option>
+            <option value="QTKD">QTKD</option>
+            <option value="Automotive">Automotive</option>
+            <option value="Marketing">Marketing</option>
+            <option value="Design">Design</option>
+          </select>
+        </div>
+
+        <div class="modal-footer">
+          <button class="btn btn-cancel-edit" id="btn-cancel-edit">Hủy</button>
+          <button class="btn btn-submit-edit" id="btn-submit-edit">Lưu thay đổi</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="../js/home_of_partner.js"></script>
+</body>    
+</html>

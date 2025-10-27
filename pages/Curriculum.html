@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../CSS/base.css" />
+    <link rel="stylesheet" href="../CSS/reset.css" />
+    <link rel="stylesheet" href="../CSS/Curriculum.css" />
+    <title>Chương trình học</title>
+  </head>
+  <body>
+    <div id="navbar-FAQ">
+      <div id="left-navbar">
+        <img src="../assets/icons/Logo phenikaa(elearning).png" alt="" />
+        <a href="">Trang chủ</a>
+        <a href="">Dashboard</a>
+        <a href="">Projects</a>
+        <a href="">Tasks</a>
+        <a href="">Reporting</a>
+        <a href="">Users</a>
+      </div>
+      <div id="right-navbar">
+        <button class="update-btn">
+          <img src="../assets/icons/Icon(elearning).png" alt="" /> Upgrade now
+        </button>
+
+        <div id="btn-setting-and-message">
+          <div id="box-setting">
+            <img src="../assets/icons/seting(elearning).png" alt="" />
+          </div>
+          <div id="box-message">
+            <img src="../assets/icons/tingting(elearning).png" alt="" />
+          </div>
+        </div>
+
+        <img src="../assets/images/FAQ(elearning).png" alt="" />
+      </div>
+    </div>
+    <div class="diven"></div>
+    <br>
+    <div class="container">
+      <div class="header">
+        <div class="list-header">
+          <p style="display: flex; align-items: center; gap: 12px">
+            <img src="../assets/icons/home-icon(elearning).png" alt="" /> Danh sách khóa
+            học
+          </p>
+          <ion-icon name="chevron-forward-outline"></ion-icon>
+          <p>Thông tin khóa học</p>
+        </div>
+        <div class="head-update">
+          <p>Cập nhật thông tin khóa học</p>
+          <div class="btn-update">
+            <button class="btn-cancel">Hủy</button>
+            <button id="btn-review">
+              <img src="../assets/icons/review(elearning).png" alt="" /> Xem thử giao diện
+            </button>
+            <button class="btn-save">Lưu cập nhật</button>
+          </div>
+        </div>
+        <div class="diven"></div>
+      </div>
+      <div class="main">
+        <div class="sidebar">
+          <a href="../pages/Update_course_information.html">Thông tin chung</a>
+          <div class="block-link-input">
+            <a href="../pages/Curriculum.html">Chương trình học </a>
+            <div></div>
+          </div>
+          <div class="block-link">
+            <a href="../pages/FAQ.html">FAQ </a>
+            <div></div>
+          </div>
+          <div class="block-link">
+            <a href="../pages/update_course_student.html">Học viên </a>
+            <div></div>
+          </div>
+        </div>
+
+        <div class="main-content">
+          <div class="head">
+            <div class="head-left">
+              <p>Chương trình học</p>
+              <div class="number-programme"></div>
+            </div>
+            <button class="btn-add">
+              <span class="plus">+</span> Thêm đầu mục
+            </button>
+          </div>
+          <div class="body">
+            <!-- <div class="block-info">
+              <div class="block-left">
+                <img src="../assets/icons/Vector(elearning).png" alt="" />
+              </div>
+
+              <div class="block-right">
+                <div class="input-info">
+                  <label for="">Tên đầu mục</label>
+                  <input type="text" value="Đối tượng tuyển sinh" />
+                </div>
+                <div class="describe">
+                  <label for="">Mô tả</label>
+                  <div id="content-list-articles">
+                    Các kiến thức nền tảng, nguyên lý cơ bản của thuật toán và
+                    giải thuật nhằm xây dựng tư duy phân tích, giải quyết và
+                    triển khai vấn đề<br />
+                    Các ngôn ngữ lập trình: Java, JavaScript, Python và các thư
+                    viện, công cụ hỗ trợ nhằm xây dựng, phát triển các ứng dụng
+                    và hệ thống phần mềm <br />
+                    Các kiến thức về cơ sở dữ liệu và SQL nhằm truy vấn, thao
+                    tác và quản lý dữ liệu <br />
+                    Các kiến thức về hệ điều hành và mạng máy tính nhằm quản lý
+                    hoạt động máy tính và các tài nguyên.
+                  </div>
+                </div>
+                <br>
+                <div id="select-metho-teaching">
+                  <label for="metho-teaching">Hình thức</label><br />
+                  <select name="" id="metho-teaching">
+                    <option value="">Video bài giảng</option>
+                    <option value="">Đọc bài viết / bài tập về nhà</option>
+                  </select>
+                </div>
+
+                <div id="upload-video-leson">
+                  <div id="images-upload">
+                    <img src="../assets/images/Thumbnail(elearning).png" alt="" />
+                  </div>
+                  <div id="content-images-upload">
+                    <p
+                      style="
+                        font-weight: 600;
+                        font-size: 16px;
+                        line-height: 24px;
+                      "
+                    >
+                      lesson 1: Bài học bắt đầu
+                    </p>
+                    <p
+                      style="
+                        font-weight: 500;
+                        font-size: 14px;
+                        line-height: 20px;
+                        color: #667085;
+                      "
+                    >
+                      06:48:20 - 570 MB
+                    </p>
+                    <div id="btn-edit-upload-video">
+                      <button>
+                        <img src="../assets/icons/picture-icon(elearning).png" alt="" />
+                        Thay thế ảnh bìa
+                      </button>
+                      <button>
+                        <img src="../assets/icons/video-icon(elearning).png" alt="" /> Tải
+                        video thay thế
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <button class="btn-delete">
+                  <img src="../assets/icons/dustbin(elearning).png" alt="" /> Xóa đầu mục
+                </button>
+              </div>
+            </div>
+
+            <div class="block-info">
+              <div class="block-left">
+                <img src="../assets/icons/Vector(elearning).png" alt="" />
+              </div>
+
+              <div class="block-right">
+                <div class="input-info">
+                  <label for="">Tên đầu mục</label>
+                  <input type="text" value="Tài liệu chuyên ngành buổi 1" />
+                </div>
+                <div class="describe">
+                  <label for="">Mô tả</label>
+                  <div id="content-list-articles">
+                    Các kiến thức nền tảng, nguyên lý cơ bản của thuật toán và
+                    giải thuật nhằm xây dựng tư duy phân tích, giải quyết và
+                    triển khai vấn đề<br />
+                    Các ngôn ngữ lập trình: Java, JavaScript, Python và các thư
+                    viện, công cụ hỗ trợ nhằm xây dựng, phát triển các ứng dụng
+                    và hệ thống phần mềm <br />
+                    Các kiến thức về cơ sở dữ liệu và SQL nhằm truy vấn, thao
+                    tác và quản lý dữ liệu <br />
+                    Các kiến thức về hệ điều hành và mạng máy tính nhằm quản lý
+                    hoạt động máy tính và các tài nguyên.
+                  </div>
+                </div>
+                <br>
+                <div id="select-metho-teaching">
+                  <label for="metho-teaching">Hình thức</label><br />
+                  <select name="" id="metho-teaching">
+                    <option value="">Video bài giảng</option>
+                    <option value="">Đọc bài viết / bài tập về nhà</option>
+                  </select>
+                </div>
+
+                <div id="upload-home-work">
+                  <div id="accordion">
+                    <div id="accordion-textLeft">Danh sách bài viết</div>
+                    <div id="accordion-textRight">
+                      Ẩn <img src="../assets/icons/icon_hide(elearning).png" alt="" />
+                    </div>
+                  </div>
+
+                  <div id="List-articles">
+                    <div class="container-list-articles">
+                      <div class="block-left-list">
+                        <img src="../assets/icons/Vector(elearning).png" alt="" />
+                      </div>
+
+                      <div id="title-articles">
+                        <div id="articles">bài 1</div>
+                        <div class="delete-ex">
+                          <img class="icon-trash" src="../assets/icons/trash-icon.png" alt=""> Xóa bài
+                        </div>
+                        <div id="articles-textRight">
+                          <img src="../assets/icons/icon_hide(elearning).png" alt="" />
+                        </div>
+                      </div>
+                    </div>
+                    <div id="content-list-articles">
+                      Các kiến thức nền tảng, nguyên lý cơ bản của thuật toán và
+                      giải thuật nhằm xây dựng tư duy phân tích, giải quyết và
+                      triển khai vấn đề<br />
+                      Các ngôn ngữ lập trình: Java, JavaScript, Python và các
+                      thư viện, công cụ hỗ trợ nhằm xây dựng, phát triển các ứng
+                      dụng và hệ thống phần mềm <br />
+                      Các kiến thức về cơ sở dữ liệu và SQL nhằm truy vấn, thao
+                      tác và quản lý dữ liệu <br />
+                      Các kiến thức về hệ điều hành và mạng máy tính nhằm quản
+                      lý hoạt động máy tính và các tài nguyên.
+                    </div>
+                  </div>
+
+                  <div id="List-articles">
+                    <div class="container-list-articles">
+                      <div class="block-left-list">
+                        <img src="../assets/icons/Vector(elearning).png" alt="" />
+                      </div>
+
+                      <div id="title-articles">
+                        <div id="articles">bai 2</div>
+                        <div class="delete-ex">
+                          <img class="icon-trash" src="../assets/icons/trash-icon.png" alt=""> Xóa bài
+                        </div>
+                        <div id="articles-textRight">
+                           <img src="../assets/icons/icon_hide(elearning).png" alt="" />
+                        </div>
+                      </div>
+                    </div>
+                    <div id="content-list-articles">
+                      Các kiến thức nền tảng, nguyên lý cơ bản của thuật toán và
+                      giải thuật nhằm xây dựng tư duy phân tích, giải quyết và
+                      triển khai vấn đề<br />
+                      Các ngôn ngữ lập trình: Java, JavaScript, Python và các
+                      thư viện, công cụ hỗ trợ nhằm xây dựng, phát triển các ứng
+                      dụng và hệ thống phần mềm <br />
+                      Các kiến thức về cơ sở dữ liệu và SQL nhằm truy vấn, thao
+                      tác và quản lý dữ liệu <br />
+                      Các kiến thức về hệ điều hành và mạng máy tính nhằm quản
+                      lý hoạt động máy tính và các tài nguyên.
+                    </div>
+                  </div>
+
+                  <div id="List-articles">
+                    <div class="container-list-articles">
+                      <div class="block-left-list">
+                        <img src="../assets/icons/Vector(elearning).png" alt="" />
+                      </div>
+
+                      <div id="title-articles">
+                        <div id="articles">bai 3</div>
+                        <div class="delete-ex">
+                          <img class="icon-trash" src="../assets/icons/trash-icon.png" alt=""> Xóa bài
+                        </div>
+                        <div id="articles-textRight">
+                         <img src="../assets/icons/icon_hide(elearning).png" alt="" />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div id="List-articles">
+                    <div class="container-list-articles">
+                      <div class="block-left-list">
+                        <img src="../assets/icons/Vector(elearning).png" alt="" />
+                      </div>
+
+                      <div id="title-articles">
+                        <div id="articles">bai 4</div>
+                        <div class="delete-ex">
+                          <img class="icon-trash" src="../assets/icons/trash-icon.png" alt=""> Xóa bài
+                        </div>
+                        <div id="articles-textRight">
+                         <img src="../assets/icons/icon_hide(elearning).png" alt="" />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div id="List-articles">
+                    <div class="container-list-articles">
+                      <div id="add-articles">
+                        <button>
+                          <img src="../assets/icons/add_gray(elearning).png" alt="" />
+                          Thêm bài
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <br>
+                <button class="btn-delete">
+                  <img class="trash" src="../assets/icons/trash.png" alt="" /> Xóa đầu mục
+                </button>
+              </div>
+            </div>
+
+            <div class="block-info">
+              <div class="block-left">
+                <img src="../assets/icons/Vector(elearning).png" alt="" />
+              </div>
+              <div class="block-right">
+                <div class="input-info">
+                  <label for="">Tên đầu mục</label>
+                  <input type="text" value="Tài liệu chuyên ngành buổi 1" />
+                </div>
+                <div class="describe">
+                  <label for="">Mô tả</label>
+                  <div id="content-list-articles">
+                    Các kiến thức nền tảng, nguyên lý cơ bản của thuật toán và
+                    giải thuật nhằm xây dựng tư duy phân tích, giải quyết và
+                    triển khai vấn đề<br />
+                    Các ngôn ngữ lập trình: Java, JavaScript, Python và các thư
+                    viện, công cụ hỗ trợ nhằm xây dựng, phát triển các ứng dụng
+                    và hệ thống phần mềm <br />
+                    Các kiến thức về cơ sở dữ liệu và SQL nhằm truy vấn, thao
+                    tác và quản lý dữ liệu <br />
+                    Các kiến thức về hệ điều hành và mạng máy tính nhằm quản lý
+                    hoạt động máy tính và các tài nguyên.
+                  </div>
+                </div>
+
+                <div id="container-Upload-file-lesson">
+                  <div id="select-metho-teaching">
+                    <label for="metho-teaching">Hình thức</label><br />
+                    <select name="" id="metho-teaching">
+                      <option value="">Video bài giảng</option>
+                      <option value="">Đọc bài viết / bài tập về nhà</option>
+                      <option value="">Tài liệu đính kèm</option>
+                    </select>
+                  </div>
+
+                  <div id="Upload-file-lesson">
+                    <div id="file-lesson">
+                      <div id="icon-file">
+                        <img src="../assets/icons/Featured icon(elearning).png" alt="" />
+                        <button>
+                          <img
+                            style="width: 20px; height: 20px"
+                            src="../assets/icons/dustbin(elearning).png"
+                            alt=""
+                          />
+                        </button>
+                      </div>
+                      <div id="name-pdf">Bài tập về nhà 1.PDF</div>
+                      <div id="size-pdf">570 MB</div>
+                    </div>
+
+                    <div id="file-lesson">
+                      <div id="icon-file">
+                        <img src="../assets/icons/Featured icon(elearning).png" alt="" />
+                        <button>
+                          <img
+                            style="width: 20px; height: 20px"
+                            src="../assets/icons/dustbin(elearning).png"
+                            alt=""
+                          />
+                        </button>
+                      </div>
+                      <div id="name-pdf">Bài tập về nhà 2.PDF</div>
+                      <div id="size-pdf">570 MB</div>
+                    </div>
+
+                    <div id="file-lesson">
+                      <div id="icon-file">
+                        <img src="../assets/icons/Featured icon(elearning).png" alt="" />
+                        <button>
+                          <img
+                            style="width: 20px; height: 20px"
+                            src="../assets/icons/dustbin(elearning).png"
+                            alt=""
+                          />
+                        </button>
+                      </div>
+                      <div id="name-pdf">Bài tập về nhà nâng siêu khó.PDF</div>
+                      <div id="size-pdf">570 MB</div>
+                    </div>
+
+                    <div id="file-lesson">
+                      <img src="../assets/icons/icloud(elearning).png" alt="" />
+                      <div id="text-1">Tải thêm tệp</div>
+                      <div id="text-2">
+                        Yêu cầu các định dạng PDF (max. 200MB)
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <br>
+                <button class="btn-delete">
+                  <img src="../assets/icons/dustbin(elearning).png" alt="" /> Xóa đầu mục
+                </button>
+                <br>
+                <div class="lastVector">
+                  <div class="block-left">
+                    <img src="../assets/icons/Vector(elearning).png" alt="" />
+                  </div>
+                  <div class="block-right">
+                    <div class="input-info">
+                      <label for="">Tên đầu mục</label>
+                      <input type="text" value="Đối tượng tuyển sinh" />
+                    </div>
+                  </div>
+                </div>
+                  <div class="describe">
+                    <label for="">Mô tả</label>
+                    <div id="content-list-articles">
+                      Các kiến thức nền tảng, nguyên lý cơ bản của thuật toán và
+                      giải thuật nhằm xây dựng tư duy phân tích, giải quyết và
+                      triển khai vấn đề<br />
+                      Các ngôn ngữ lập trình: Java, JavaScript, Python và các
+                      thư viện, công cụ hỗ trợ nhằm xây dựng, phát triển các ứng
+                      dụng và hệ thống phần mềm <br />
+                      Các kiến thức về cơ sở dữ liệu và SQL nhằm truy vấn, thao
+                      tác và quản lý dữ liệu <br />
+                      Các kiến thức về hệ điều hành và mạng máy tính nhằm quản
+                      lý hoạt động máy tính và các tài nguyên.
+                    </div>
+                  </div>
+
+                  <div id="container-quizz">
+                    <div id="select-metho-teaching">
+                      <label for="metho-teaching">Hình thức</label><br />
+                      <select name="" id="metho-teaching">
+                        <option value="">Video bài giảng</option>
+                        <option value="">Đọc bài viết / bài tập về nhà</option>
+                        <option value="">Quizz (trắc nghiệm)</option>
+                      </select>
+                    </div>
+
+                    <div id="setting-quizz">
+                      <div>
+                        <label for="setting-quizz-time"
+                          >Thời gian làm bài (phút)</label
+                        ><br />
+                        <input
+                          id="setting-quizz-time"
+                          value=""
+                          type="text"
+                        />
+                      </div>
+
+                      <div>
+                        <label for="setting-quizz-pass"
+                          >Điều kiện qua bài (% số câu trả lời đúng)</label
+                        ><br />
+                        <input
+                          id="setting-quizz-pass"
+                          value=""
+                          type="text"
+                        />
+                      </div>
+                    </div>
+
+                    <div id="upload-home-work">
+                      <div id="accordion">
+                        <div id="accordion-textLeft">Danh sách bài viết</div>
+                        <div id="accordion-textRight">
+                          ẩn <img src="../assets/icons/icon_hide(elearning).png" alt="" />
+                        </div>
+                      </div>
+
+                      <div id="List-articles">
+                        <div class="container-list-articles">
+                          <div class="block-left-list">
+                            <img src="../assets/icons/Vector(elearning).png" alt="" />
+                          </div>
+
+                          <div id="title-articles">
+                            <div id="articles">bai 1</div>
+                            <div id="articles-textRight">
+                              ẩn
+                              <img src="../assets/icons/icon_hide(elearning).png" alt="" />
+                            </div>
+                          </div>
+                        </div>
+                        <div id="content-list-articles">Cái này là gì</div>
+                      </div>
+
+                      <div id="List-articles">
+                        <div class="container-list-articles">
+                          <div class="block-left-list">
+                            <img src="../assets/icons/Vector(elearning).png" alt="" />
+                          </div>
+
+                          <div id="title-articles">
+                            <div id="articles">bai 2</div>
+                            <div id="articles-textRight">
+                              ẩn
+                              <img src="../assets/icons/icon_hide(elearning).png" alt="" />
+                            </div>
+                          </div>
+                        </div>
+                        <div id="content-list-articles">
+                          Có bao nhiêu cái này.
+                        </div>
+                      </div>
+
+                      <div id="List-articles">
+                        <div class="container-list-articles">
+                          <div class="block-left-list">
+                            <img src="../assets/icons/Vector(elearning).png" alt="" />
+                          </div>
+
+                          <div id="title-articles">
+                            <div id="articles">bai 3</div>
+                            <div id="articles-textRight">
+                              ẩn
+                              <img src="../assets/icons/icon_hide(elearning).png" alt="" />
+                            </div>
+                          </div>
+                        </div>
+
+                        <div id="content-list-articles">
+                          Cần bao nhiêu lần nữa
+                        </div>
+
+                        <div id="content-list-Answer">
+                          Đáp án
+                          <div id="answer-button-container">
+                            <button id="add-correct-answer">
+                              <img src="../assets/icons/wrong(elearning).png" alt="" />
+                              Thêm đáp án sai
+                            </button>
+                            <button id="add-wrong-answer">
+                              <img src="../assets/icons/correct(elearning).png" alt="" /> 
+                              Thêm đáp án đúng
+                            </button>
+                          </div>
+                        </div>
+
+                        <div id="container-Answer">
+                          <button>
+                            <img src="../assets/icons/Vector(elearning).png" alt="" />
+                          </button>
+                          <div id="Answer">A</div>
+                          <button>
+                            <img
+                              src="../assets/icons/delete-answer(elearning).png"
+                              alt=""
+                            />
+                          </button>
+                        </div>
+
+                        <div id="container-Answer">
+                          <button>
+                            <img src="../assets/icons/Vector(elearning).png" alt="" />
+                          </button>
+                          <div id="Answer">B</div>
+                          <button>
+                            <img
+                              src="../assets/icons/delete-answer(elearning).png"
+                              alt=""
+                            />
+                          </button>
+                        </div>
+
+                        <div id="container-Answer">
+                          <button>
+                            <img src="../assets/icons/Vector(elearning).png" alt="" />
+                          </button>
+                          <div id="Answer-correct">C</div>
+                          <button>
+                            <img
+                              src="../assets/icons/delete-answer(elearning).png"
+                              alt=""
+                            />
+                          </button>
+                        </div>
+
+                        <div id="container-Answer">
+                          <button>
+                            <img src="../assets/icons/Vector(elearning).png" alt="" />
+                          </button>
+                          <div id="Answer">D</div>
+                          <button>
+                            <img
+                              src="../assets/icons/delete-answer(elearning).png"
+                              alt=""
+                            />
+                          </button>
+                        </div>
+                      </div>
+
+                      <div id="List-articles">
+                        <div class="container-list-articles">
+                          <div id="add-articles">
+                            <button>
+                              <img src="../assets/icons/add_gray(elearning).png" alt="" />
+                              Thêm bài
+                            </button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <br>
+                  <button class="btn-delete">
+                    <img src="../assets/icons/dustbin(elearning).png" alt="" /> Xóa đầu mục
+                  </button>
+                </div>
+              </div> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../js/Curriculum.js"></script> 
+  </body>
+</html>

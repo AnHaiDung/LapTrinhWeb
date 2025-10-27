@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chương trình học</title>
+    <link rel="stylesheet" href="../css/show-study-program.css" />
+    <link
+      href="https://unpkg.com/ionicons@7.1.0/dist/ionicons.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link
+    rel="shortcut icon"
+    href="https://learn.rikkeiacademy.com/favicon.ico.png"
+  />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar bên trái -->
+      <div class="sidebar">
+        <div class="sidebar-top">
+          <img
+            src="../assets/images/logoPhenika-block-left.png"
+            alt="Logo"
+            class="logo"
+          />
+          <div class="search-bar">
+            <img
+              src="../assets/icons/search.png"
+              alt="Search"
+              class="search-icon"
+            />
+            <input type="text" placeholder="Tìm kiếm" />
+          </div>
+          <div class="menu">
+            <a href="../pages/account-details.html" class="menu-item">
+              <ion-icon class="icon" name="people-outline"></ion-icon> Tài khoản
+            </a>
+            <a href="../partners.html" class="menu-item">
+              <img class="icon" src="../assets/icons/hand-icon.png" alt="" />
+              Đối tác
+            </a>
+            <a href="../e-learning-course.html" class="menu-item">
+              <img
+                class="icon"
+                src="../assets/icons/Video-elearning.png"
+                alt=""
+              />
+              Khóa học (E-learning)
+            </a>
+            <a
+              href="../pages/office-course-manager.html"
+              class="menu-item active"
+              id="learning-course"
+            >
+              <img class="icon" src="../assets/icons/class-icon.png" alt="" />
+              Lớp học offline
+            </a>
+            <a href="../exams.html" class="menu-item">
+              <img class="icon" src="../assets/icons/Exam-icon.png" alt="" /> Kỳ
+              thi
+            </a>
+            <a href="../certificates.html" class="menu-item">
+              <img
+                class="icon"
+                src="../assets/icons/certificate-icon.png"
+                alt=""
+              />
+              Chứng chỉ
+            </a>
+            <a href="../financial-reports.html" class="menu-item">
+              <img class="icon" src="../assets/icons/report-icon.png" alt="" />
+              Báo cáo tài chính
+            </a>
+            <a href="../infrastructure.html" class="menu-item">
+              <img
+                class="icon"
+                src="../assets/icons/Buildings-icon.png"
+                alt=""
+              />
+              Cơ sở hạ tầng
+            </a>
+            <a href="../news.html" class="menu-item">
+              <img class="icon" src="../assets/icons/news-icon.png" alt="" />
+              Tin tức, thông báo
+            </a>
+            <a href="../settings.html" class="menu-item">
+              <img class="icon" src="../assets/icons/setting-icon.png" alt="" />
+              Cấu hình
+            </a>
+          </div>
+        </div>
+        <div class="sidebar-bottom">
+          <img
+            src="../assets/images/Avatar.png"
+            alt="Logout"
+            class="logout-icon"
+          />
+          <div class="user-info">
+            <div class="user-details">
+              <p class="user-name">Trần Hữu Nam</p>
+              <img src="../assets/icons/Icon-out.png" alt="" />
+            </div>
+            <p class="user-email">namtran94@phenikaa.com</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Phần nội dung chính -->
+      <div class="main-content">
+        <!-- Breadcrumb và tiêu đề -->
+        <div class="breadcrumb">
+          <img src="../assets/icons/home-icon.png" alt="Home" />
+          <ion-icon name="chevron-forward-outline"></ion-icon>
+          <span class="breadcrumb-text">Danh sách khóa học</span>
+          <ion-icon name="chevron-forward-outline"></ion-icon>
+          <span class="breadcrumb-text">Nhập môn lập trình C++</span>
+        </div>
+        <div class="header">
+          <h1>Nhập môn lập trình C++</h1>
+          <div>
+            <button class="btn-copy">
+              <ion-icon name="copy-outline"></ion-icon> Nhân bản khóa học
+            </button>
+            <button id="btn-update" class="btn-update">
+              <ion-icon name="create-outline"></ion-icon> Cập nhật thông tin
+            </button>
+          </div>
+        </div>
+        <!-- Số lượng người dùng -->
+        <div class="list-account">
+          <div id="general-information" class="box-list">
+            <p>Thông tin chung</p>
+          </div>
+          <div id="study-program" class="box-list-active">
+            <p>Chương trình học</p>
+          </div>
+          <div id="input-request" class="box-list">
+            <p>Yêu cầu đầu vào</p>
+          </div>
+          <div id="students" class="box-list">
+            <p>Học viên</p>
+            <p class="number-user">2</p>
+          </div>
+          <div id="exam-schedule" class="box-list">
+            <p>Lịch thi</p>
+          </div>
+        </div>
+        <section class="study-program">
+          <p class="title-program">Chương trình học</p>
+          <div class="block-program">
+            <div class="left">
+              <img src="../assets/icons/Icon-wrap.png" alt="" />
+            </div>
+            <div class="right">
+              <p class="title-right">Kiến thức chuyên nghành</p>
+              <p class="paragraph">
+                Các kiến thức nền tảng, nguyên lý cơ bản của thuật toán và giải
+                thuật nhằm xây dựng tư duy phân tích, giải quyết và triển khai
+                vấn đề <br />
+                Các ngôn ngữ lập trình: Java, JavaScript, Python và các thư
+                viện, công cụ hỗ trợ nhằm xây dựng, phát triển các ứng dụng và
+                hệ thống phần mềm <br />
+                Các kiến thức về cơ sở dữ liệu và SQL nhằm truy vấn, thao tác và
+                quản lý dữ liệu <br />
+                Các kiến thức về hệ điều hành và mạng máy tính nhằm quản lý hoạt
+                động máy tính và các tài nguyên.
+              </p>
+            </div>
+          </div>
+          <div class="block-program">
+            <div class="left">
+              <img src="../assets/icons/Icon-wrap.png" alt="" />
+            </div>
+            <div class="right">
+              <p class="title-right">Kiến thức đại cương</p>
+              <p class="paragraph">
+                Các kiến thức về Toán học – nền tảng cho ngành đào tạo <br />
+                Các kiến thức đại cương về Triết học, Lý luận của Chủ nghĩa Mác
+                Lenin và Tư tưởng Hồ Chí Minh
+              </p>
+            </div>
+          </div>
+          <div class="block-program">
+            <div class="left">
+              <img src="../assets/icons/Icon-wrap.png" alt="" />
+            </div>
+            <div class="right">
+              <p class="title-right">Kỹ năng chuyên môn</p>
+              <p class="paragraph">
+                Sau khi hoàn thành chương trình học, bạn sẽ nắm vững các kỹ năng
+                liên quan đến lập trình Front-end và Back-end: <br />
+                <br />
+                Lập trình web và phát triển ứng dụng web <br />
+                Thiết kế giao diện người dùng và trải nghiệm người dùng <br />
+                Phát triển ứng dụng di động trên các nền tảng như iOS và Android
+                <br />
+                Bảo mật thông tin và an ninh mạng <br />
+                Kỹ thuật liên quan đến trí tuệ nhân tạo và máy học (Machine
+                Learning)
+              </p>
+            </div>
+          </div>
+          <div class="block-program">
+            <div class="left">
+              <img src="../assets/icons/Icon-wrap.png" alt="" />
+            </div>
+            <div class="right">
+              <p class="title-right">Kỹ năng mềm</p>
+              <p class="paragraph">
+                Tại mỗi kỳ học, bạn sẽ có các học phần liên quan đến các kỹ năng
+                mềm để có thể làm việc cá nhân và đội nhóm hiệu quả. Một số kỹ
+                năng mềm như: <br />
+                <br />
+                Tư duy lập trình <br />
+                Kỹ năng giải quyết vấn đề <br />
+                Kỹ năng thuyết trình <br />
+                Kỹ năng quản lý thời gian và lập kế hoạch <br />
+                Kỹ năng tìm kiếm thông tin hiệu quả <br />
+                Kỹ năng viết CV và phỏng vấn…
+              </p>
+            </div>
+          </div>
+          <div class="block-program">
+            <div class="left">
+              <img src="../assets/icons/Icon-wrap.png" alt="" />
+            </div>
+            <div class="right">
+              <p class="title-right">Ngoại ngữ</p>
+              <p class="paragraph">
+                Bạn sẽ được học Tiếng Anh giao tiếp xuyên suốt quá trình học
+                nhằm nâng cao khả năng sử dụng, phục vụ học tập, nghiên cứu và
+                giao tiếp với cộng đồng công nghệ trong khu vực và quốc tế
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script src="../js/show-study-program.js"></script>
+  </body>
+</html>

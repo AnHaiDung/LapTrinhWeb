@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lịch thi</title>
+    <link rel="stylesheet" href="../css/exam-schedule.css" />
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link
+    rel="shortcut icon"
+    href="https://learn.rikkeiacademy.com/favicon.ico.png"
+  />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div class="list-header">
+          <p id="home" style="display: flex; align-items: center; gap: 12px">
+            <img src="../assets/icons/home-icon.png" alt="" /> Danh sách khóa
+            học
+          </p>
+          <ion-icon name="chevron-forward-outline"></ion-icon>
+          <p>Thông tin khóa học</p>
+        </div>
+        <div class="head-update">
+          <p>Cập nhật thông tin khóa học</p>
+          <div class="btn-update">
+            <button class="btn-cancel">Hủy</button>
+            <button class="btn-save">Lưu cập nhật</button>
+          </div>
+        </div>
+        <div class="diven"></div>
+      </div>
+      <div class="main">
+        <div class="sidebar">
+          <a href="../pages/general-information.html">Thông tin chung</a>
+          <div class="block-link">
+            <a href="../pages/study-program.html">Chương trình học </a>
+          </div>
+          <div class="block-link">
+            <a href="../pages/input-request.html">Yêu cầu đầu vào </a>
+          </div>
+          <div class="block-link">
+            <a href="../pages/students.html">Học viên </a>
+          </div>
+          <a href="../pages/schedule-table.html">Lịch học</a>
+          <div class="block-link-calendar">
+            <a href="../pages/exam-schedule.html">Lịch thi </a>
+            <div class="number-exams"></div>
+          </div>
+        </div>
+        <div class="main-content">
+          <div class="head">
+            <div class="head-left">
+              <p>Lịch thi</p>
+              <div class="number-programme">2</div>
+            </div>
+            <button class="btn-add">
+              <img src="../assets/icons/Icon-add.png" alt="" /> Thêm đầu mục
+            </button>
+          </div>
+          <div class="body">
+            <!-- Danh sách lịch thi sẽ được render động -->
+          </div>
+        </div>
+      </div>
+    </div>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../js/exam-schedule.js"></script>
+  </body>
+</html>
